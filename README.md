@@ -32,6 +32,7 @@ const faruque = {
 - 🎓 Building **education-technology platforms** — CRM, university gateway and AI university products
 - 🏢 Part of **TEAM 360** and **Softaurix**, shipping SaaS products used by real businesses
 - 🧩 Experienced in **Laravel microservices, API gateways and RBAC services**
+- 🆕 Latest work: [**NEN Automobiles**](https://nenautomobiles.com) · Also built the [**Shiaronam**](https://shiaronam.com) news portal on a microservice architecture
 - 🔐 Author of a reusable **Laravel multi-guard role & permission package**
 - ☁️ Exploring **CI/CD, zero-downtime deployments and AWS**
 
@@ -58,6 +59,8 @@ const faruque = {
 [![ApplyWorld](https://img.shields.io/badge/ApplyWorld-Study_Abroad-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://applyworldgroup.com)
 [![University Gateway](https://img.shields.io/badge/University_Gateway-Admissions-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](http://universitygateway.io)
 [![MySolusy](https://img.shields.io/badge/MySolusy-SME_Software-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mysolusy.com)
+[![Shiaronam](https://img.shields.io/badge/Shiaronam-News_Portal-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shiaronam.com)
+[![NEN Automobiles](https://img.shields.io/badge/NEN_Automobiles-Latest_Work-14b8a6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nenautomobiles.com)
 
 </div>
 
@@ -68,6 +71,8 @@ const faruque = {
 | 🎓 [**University Gateway**](http://universitygateway.io) | Connects students, recruitment partners and global institutions — admissions, visa support, scholarships and program matching |
 | 💼 [**MySolusy**](https://mysolusy.com) | Affordable business-management software for SMEs — HRM, Accounting, Sales and Product Management |
 | 🤖 [**AI University**](https://ai-university-website.vercel.app) | AI-powered university platform with website, student portal and Laravel API |
+| 📰 [**Shiaronam**](https://shiaronam.com) | News portal built on a **microservice architecture** |
+| 🚗 [**NEN Automobiles**](https://nenautomobiles.com) | 🆕 **My latest work** — automobile business website |
 
 ---
 
@@ -81,7 +86,7 @@ const faruque = {
 | 🧱 **Laravel Microservices** | Lead, Task, Attendance, Payroll, Expense, Email and Recruitment services, plus an API Gateway and a dedicated RBAC service |
 | 🏢 **HRM & ERP** | HRM systems, ERP backend and front-end, payroll and attendance |
 | 🛒 **E-commerce & POS** | Multi-vendor and single-vendor marketplaces, restaurant POS, BuyOnline |
-| 📰 **Web & Portals** | News portal, company websites, study-abroad and university websites |
+| 📰 **Web & Portals** | Shiaronam news portal (microservice architecture), NEN Automobiles, company websites, study-abroad and university websites |
 
 ---
 
@@ -151,12 +156,10 @@ const faruque = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Faruque5698&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faruque5698&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Faruque5698&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Faruque5698&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=Faruque5698&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Faruque5698&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 
 </div>
 
