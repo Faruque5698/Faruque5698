@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Md.%20Ashaduzzaman%20Faruque&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Laravel%20%C2%B7%20Node.js%20%C2%B7%20SaaS%20%26%20CRM%20Platforms&descAlignY=58&descSize=18" width="100%" alt="header" />
+<h1>Md. Ashaduzzaman Faruque</h1>
+
+<h3>Full-Stack Developer &nbsp;·&nbsp; Laravel &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; SaaS &amp; CRM Platforms</h3>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+SaaS+%26+CRM+platforms+at+TEAM+360;EdTech+%7C+HRM+%7C+ERP+%7C+E-commerce;Laravel+microservices+%26+REST+APIs;Clean+architecture+%26+SOLID+principles" alt="Typing SVG" />
@@ -8,9 +10,9 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Faruque5698&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/Faruque5698?style=for-the-badge&logo=github&color=2c5364)
-![Repos](https://img.shields.io/badge/Public%20Repos-80%2B-38bdf8?style=for-the-badge&logo=bookstack&logoColor=white)
+[![TEAM 360](https://img.shields.io/badge/TEAM_360-Team--Dot360-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://team360.org)
+[![Softaurix](https://img.shields.io/badge/Softaurix-Software_Solutions-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://softaurix.com/)
+[![Latest Work](https://img.shields.io/badge/Latest_Work-NEN_Automobiles-14b8a6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nenautomobiles.com)
 
 </div>
 
@@ -32,7 +34,8 @@ const faruque = {
 - 🎓 Building **education-technology platforms** — CRM, university gateway and AI university products
 - 🏢 Part of **TEAM 360** and **Softaurix**, shipping SaaS products used by real businesses
 - 🧩 Experienced in **Laravel microservices, API gateways and RBAC services**
-- 🆕 Latest work: [**NEN Automobiles**](https://nenautomobiles.com) · Also built the [**Shiaronam**](https://shiaronam.com) news portal on a microservice architecture
+- 🆕 Latest work: [**NEN Automobiles**](https://nenautomobiles.com)
+- 📰 Architected & built [**Shironam**](https://shironam.com) on a **microservice architecture** (Apache APISIX, Python, Go, Next.js, Kafka, MongoDB, PostgreSQL, Cassandra, ClickHouse) with a fully **automated AI news pipeline**
 - 🔐 Author of a reusable **Laravel multi-guard role & permission package**
 - ☁️ Exploring **CI/CD, zero-downtime deployments and AWS**
 
@@ -59,7 +62,7 @@ const faruque = {
 [![ApplyWorld](https://img.shields.io/badge/ApplyWorld-Study_Abroad-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://applyworldgroup.com)
 [![University Gateway](https://img.shields.io/badge/University_Gateway-Admissions-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](http://universitygateway.io)
 [![MySolusy](https://img.shields.io/badge/MySolusy-SME_Software-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mysolusy.com)
-[![Shiaronam](https://img.shields.io/badge/Shiaronam-News_Portal-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shiaronam.com)
+[![Shironam](https://img.shields.io/badge/Shironam-News_%26_AI_Automation-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shironam.com)
 [![NEN Automobiles](https://img.shields.io/badge/NEN_Automobiles-Latest_Work-14b8a6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nenautomobiles.com)
 
 </div>
@@ -71,7 +74,7 @@ const faruque = {
 | 🎓 [**University Gateway**](http://universitygateway.io) | Connects students, recruitment partners and global institutions — admissions, visa support, scholarships and program matching |
 | 💼 [**MySolusy**](https://mysolusy.com) | Affordable business-management software for SMEs — HRM, Accounting, Sales and Product Management |
 | 🤖 [**AI University**](https://ai-university-website.vercel.app) | AI-powered university platform with website, student portal and Laravel API |
-| 📰 [**Shiaronam**](https://shiaronam.com) | News portal built on a **microservice architecture** |
+| 📰 [**Shironam**](https://shironam.com) | News platform ("Trusted News and Voices") on a **microservice architecture** with an **AI-automated** scrape → summarize → categorize → publish → verify pipeline — [details below](#-shironam--microservices--ai-news-automation) |
 | 🚗 [**NEN Automobiles**](https://nenautomobiles.com) | 🆕 **My latest work** — automobile business website |
 
 ---
@@ -86,7 +89,43 @@ const faruque = {
 | 🧱 **Laravel Microservices** | Lead, Task, Attendance, Payroll, Expense, Email and Recruitment services, plus an API Gateway and a dedicated RBAC service |
 | 🏢 **HRM & ERP** | HRM systems, ERP backend and front-end, payroll and attendance |
 | 🛒 **E-commerce & POS** | Multi-vendor and single-vendor marketplaces, restaurant POS, BuyOnline |
-| 📰 **Web & Portals** | Shiaronam news portal (microservice architecture), NEN Automobiles, company websites, study-abroad and university websites |
+| 📰 **Web & Portals** | Shironam news platform (microservices + AI automation), NEN Automobiles, company websites, study-abroad and university websites |
+
+---
+
+## 📰 Shironam — Microservices & AI News Automation
+
+[**shironam.com**](https://shironam.com) — a news platform I built on a **polyglot microservice architecture**, where the newsroom workflow runs on its own with AI.
+
+### 🤖 Automated AI pipeline
+
+```mermaid
+flowchart LR
+    A["🕷️ Scrape news"] --> B["🧠 AI summarize"]
+    B --> C["🏷️ AI categorize"]
+    C --> D["🚀 Publish"]
+    D --> E["✅ AI verify"]
+    E -.->|"issue found"| B
+```
+
+| Step | What happens |
+| :-- | :-- |
+| 🕷️ **Scrape** | The system collects news on its own from sources |
+| 🧠 **Summarize** | AI writes the summary of each article |
+| 🏷️ **Categorize** | AI assigns the right category |
+| 🚀 **Publish** | Articles go live automatically |
+| ✅ **Verify** | AI checks the published result to make sure it is correct |
+
+### 🧱 Architecture & stack
+
+| Layer | Technology |
+| :-- | :-- |
+| **API Gateway** | Apache APISIX |
+| **Services** | Python, Go |
+| **Frontend** | Next.js |
+| **Messaging / Event streaming** | Apache Kafka |
+| **Databases** | PostgreSQL, MongoDB, Apache Cassandra |
+| **Analytics** | ClickHouse |
 
 ---
 
@@ -133,11 +172,22 @@ const faruque = {
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+
+**Architecture & Streaming**
+
+![Apache APISIX](https://img.shields.io/badge/Apache_APISIX-E8433E?style=for-the-badge&logo=apache&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-0ea5e9?style=for-the-badge&logo=serverless&logoColor=white)
 
 **Databases**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
 
 **DevOps & Tools**
 
